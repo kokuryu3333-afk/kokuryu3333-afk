@@ -1,5 +1,7 @@
 # Ryuki Arai · NEXDOOR Works
 
+**Founder & Independent Researcher**
+
 I build infrastructure and study what happens when AI agents share work, remember it, and act on it. Based in Japan.
 
 **Research notes · 2026-12-20** | [MAGI](#magi) · [NCDB](#ncdb) · [Hybrid-Hippocampus](#hybrid-hippocampus) · [Semantic Fortress](#semantic-fortress)
