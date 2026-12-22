@@ -4,7 +4,9 @@
 
 I build infrastructure and study what happens when AI agents share work, remember it, and act on it. Based in Japan.
 
-**Research notes · 2026-12-20** | [MAGI](#magi) · [NCDB](#ncdb) · [Hybrid-Hippocampus](#hybrid-hippocampus) · [Semantic Fortress](#semantic-fortress)
+**Research notes · 2026-12-22** | [MAGI](https://github.com/kokuryu3333-afk/MAGI) · [NCDB](https://github.com/kokuryu3333-afk/NCDB) · [Hybrid-Hippocampus](https://github.com/kokuryu3333-afk/Hybrid-Hippocampus) · [Semantic Fortress](https://github.com/kokuryu3333-afk/Semantic-Fortress)
+
+**Running in public** | [Mainichi IT Radio](https://kokuryu3333-afk.github.io/mainichi-it-radio/) — a daily AI-narrated tech radio programme, researched, scripted and published every day ([repository](https://github.com/kokuryu3333-afk/mainichi-it-radio)).
 
 ## MAGI
 
@@ -67,5 +69,7 @@ The audit decision was **ALLOW** with one row updated. Configuration substitutio
 MAGIでは、作業を再開したときに提案者・実行者・検証者を区別できるかを研究しています。NCDBでは、別のエージェントの経験を参照しても、誰が最初に観測したのかを残す設計を検討しています。
 
 Hybrid-Hippocampusの次の検証課題は、要約に元の記録を選んで補うと、回答の正しさと出典の正しさがそれぞれどう変わるかです。Semantic Fortress（意味守）では、承認された更新だけを対象行に反映し、監査記録と実際の変更が一致することを試験環境で確認しました。
+
+事業としてはNEXDOOR Worksとして、AIとクラウドの活用診断、レガシーシステム改善の伴走支援を行っています。毎日ITラジオは、その日常運用の一部として毎日公開しています。
 
 *Public research summary. Examples use synthetic data. Production code, private conversations and raw logs are excluded.*
